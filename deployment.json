@@ -1,8 +1,8 @@
 {
-  "task": "StockMarket",
+  "task": "weather forecast",
   "task_id": "",
   "round": 1,
-  "brief": "Build ONLY a stock screening application.\n\nThis is NOT a weather application.\nThis is NOT a cryptocurrency application.\nThis is NOT a finance dashboard with dummy data.\n\nThe application MUST be a stock screener.\n\nRequirements:\n\n- Fetch real-time stock market data using a stock market API.\n- Automatically select the most suitable free stock API.\n- Do not use any weather APIs.\n- Do not generate weather-related UI or functionality.\n- Do not generate placeholder or dummy stock data.\n\nFeatures:\n\n- Search by company name or ticker symbol.\n- Display:\n  - Company Name\n  - Ticker\n  - Current Price\n  - Daily Change %\n  - Market Cap\n  - Volume\n  - Sector\n- Sort by every column.\n- Filter by:\n  - Sector\n  - Price\n  - Market Cap\n  - Daily Gain/Loss\n- Responsive table.\n- Watchlist saved in localStorage.\n- Detailed stock modal.\n- Interactive price chart.\n- Loading indicators.\n- Error handling.\n- Empty-state UI.\n\nIf the selected stock API requires an API key:\n\n- Automatically generate an \"API Settings\" panel.\n- Save the key in localStorage.\n- Restore it automatically.\n- Validate it before making requests.\n- Show helpful error messages.\n\nGenerate a complete standalone index.html with inline CSS and JavaScript.\n\nDo not generate any weather-related code.",
-  "deployed_at": "2026-07-16 05:09:45 UTC",
+  "brief": "A responsive weather dashboard with city search, current temperature, humidity, and weather icons.",
+  "deployed_at": "2026-11-29 06:44:24 UTC",
   "deployment_count": "See commit history"
 }
